@@ -1,0 +1,31 @@
+.counter-container {
+    border: 2px solid black;
+    color: black;
+    border-radius: 6px;
+    margin: 10px;
+    width: max-content;
+    padding: 10px;
+
+
+
+
+    .btn {
+        color: white;
+        font-size: 16px;
+        font-weight: 500; // or bold
+        border-radius: 4px;
+        background-color: gray;
+        margin-left: 6px;
+        margin-bottom: 6px;
+    }
+
+    .btn-dlt {
+        color: white;
+        font-size: 16px;
+        font-weight: 500; // or bold
+        border-radius: 4px;
+        background-color: red;
+        margin-left: 6px;
+        margin-bottom: 6px;
+    }
+}

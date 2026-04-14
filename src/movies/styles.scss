@@ -1,0 +1,25 @@
+.movies {
+display: flex;
+gap: 5px;
+width: 100%;
+padding: 30px;
+
+.movies-left{
+width: 20%;
+border: solid 2px black;
+
+}
+.movies-right{
+width: 80%;
+border: solid 2px black;
+}
+
+    .dlt-btn {
+        background-color: #d92323;
+        color: white;
+        border: 0px;
+        border-radius: 13px;
+        font-size: 15PX;
+        font-weight: 400;
+    }
+}
